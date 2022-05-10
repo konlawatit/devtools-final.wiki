@@ -28,7 +28,8 @@
 
 ## Acceptance Test
 [Acceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit#gid=952614618)
-| Case No. | Case Name | Case Description | Input วัน/เดือน/ปี | Input ชื่อรายการ | Input ประเภทรายการ(รายรับ, รายจ่าย) | Input จำนวนเงิน( > 0 ) | Expected Result|
-| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------- |
-| 1 |  |  |  |  |  |  |  |
+| Case No. | Case Name  | Input ชื่อ | Input นามสกุล | Input เบอร์โทรศัพท์ | Expected Result|
+| ------ | ------ | ------ | ------ | ------ | ------- |
+| 1 | กรอกข้อมูลไม่ถูกต้อง | กลวัชร | หัสไทรทอง | 999 | ไม่สามารถ submit form ได้ เนื่อจาก เบอร์โทรศัพท์ไม่ถูกต้อง |  |
+| 2 | กรอกข้อมูลถูกต้อง | กลวัชร | หัสไทรทอง | 0908835311 | สามารถ submit form ได้ |  |
 
