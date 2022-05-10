@@ -15,3 +15,20 @@
 1. `Frontend: ใช้ Next.js ในการพัฒนาโดยมีการรับส่งข้อมูลกับ Backend ผ่าน RESTApi`
 2. `Backend: ใช้ Node.js และ Express ในการสร้าง RESTApi ในการรับส่งข้อมูลกับ Frontend และใช้ Mongoose ในการจัดการ Database`
 3. `Database: ใช้ MongoDB ในการเป็นฐานข้อมูล`
+
+## แผนการพัฒนา
+<img src="https://cdn.discordapp.com/attachments/973489571461488680/973502830730166322/unknown.png" alt="" />
+
+* การทำงานนั้นจะทำงานเป็นทีมโดยจะมีการนำ Project management tools เข้ามาใช้งานคือ trello เพื่อช่วยในการจัดการงานและตรวจสอบ Task การทำงาน
+
+1. Backlog คือส่วนของงานที่ยังไม่ได้แตก Task ย่อยๆ เป็นส่วนที่จะต้องทำแต่ยังไม่ได้ทำตอนนี้
+2. To Do คือส่วนที่ต้องทำ ที่ได้แตก Task ย่อยๆจาก Backlog ที่ได้เลือกมาเพื่อให้ละเอียดในการทำงาน
+3. Doing คือส่วนที่บอกว่า Task นี้ได้มีคนรับไปทำ
+4. Done คือการบอกว่า Task นี้ได้ทำงานเสร็จสิ้นแล้ว
+
+## Acceptance Test
+[Acceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit#gid=952614618)
+| Case No. | Case Name | Case Description | Input วัน/เดือน/ปี | Input ชื่อรายการ | Input ประเภทรายการ(รายรับ, รายจ่าย) | Input จำนวนเงิน( > 0 ) | Expected Result|
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------- |
+| 1 |  |  |  |  |  |  |  |
+
